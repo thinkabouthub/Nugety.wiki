@@ -19,7 +19,7 @@ As described by [Martin Fowler](http://martinfowler.com/bliki/EvolutionarySOA.ht
 
 >Planned design works out the design of software and it's functionality in one phase and builds (programs) it in a subsequent phase. In this case changing the design is hard once you've begun construction. Evolutionary design assumes regular change of the design even once you've done significant programming.
 
-Nugety can facilitate **Agile Development** by assuming the principals of **Sacrificial Architecture**. It allows allow modules to be created quickly in isolation from the common code-base and then modified or even replaced with minimal or no impact on other modules.
+Nugety can facilitate **Agile Development** by assuming the principals of **Sacrificial Architecture**. It allows modules to be created quickly and in isolation from the common code-base. With Nugety a module can then be modified or even replaced with minimal or no impact on other modules hosted within the same process.
 
 ##Test Driven Development##
 
