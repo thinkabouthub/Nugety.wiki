@@ -6,7 +6,7 @@ By definition, Distributed Development is difficult due to the ‘tyranny of dis
 Outsourcing of software development and distributed development teams is now common place. In such an environment, **Separation of Concerns** via **Modular Architecture** can assist in overcoming many of the [challenges and risk faced in distributed development](https://www.thoughtworks.com/insights/blog/challenges-faced-distributed-development).
   
 ##Loosely Coupled Design##
-**Modular Architecture** and **"Microservices"** - yet another new term on the crowded streets of software architecture, are two solutions to this design challenge, yet are not mutually exclusive. In the "real world", Microservices can often introduce a whole set of new challenges around scaling and manageability. In addition, the suite of services you choose to make available within a single process and how these [services are grouped](http://martinfowler.com/articles/microservice-testing/#anatomy-modules) will usually benefit from Nugety and a Modular design. 
+**Modular Architecture** and **"Microservices"** - yet another new term on the crowded streets of software architecture, are two solutions to this design challenge, yet are not mutually exclusive. In the "real world", Microservices can often introduce a whole set of new challenges around scaling and manageability. In addition, the suite of services you choose to make available within a single process and how these services are grouped will usually benefit from Nugety and a Modular design. 
 
 ##Sacrificial Architecture##
 [Sacrificial Architecture](http://martinfowler.com/bliki/SacrificialArchitecture.html) as described by Martin Fowler
