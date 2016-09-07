@@ -1,7 +1,7 @@
 #Some Use Cases for adopting Nugety#
 
 ##Distributed Development Team##
-By definition, Distributed Development is difficult due to the ‘tyranny of distance’. In fact, in the early days of Agile adoption, some purists believed that Agility and Distributed Development could not coexist
+By definition, Distributed Development is difficult due to the ‘tyranny of distance’. In fact, in the early days of Agile adoption, some purists believed that Agility and Distributed Development could not coexist.
 
 Outsourcing of software development and distributed development teams is now common place. In such an environment, **Separation of Concerns** via **Modular Architecture** can assist in overcoming many of the [challenges and risk faced in distributed development](https://www.thoughtworks.com/insights/blog/challenges-faced-distributed-development).
   
@@ -21,5 +21,5 @@ As described by [Martin Fowler](http://martinfowler.com/bliki/EvolutionarySOA.ht
 
 Nugety can facilitate **Agile Development** by assuming the principals of **Sacrificial Architecture**. It allows modules to be created quickly and in isolation from the common code-base. With Nugety, a module can be easily modified or even replaced with minimal or no impact on other modules.
 
-##Test Driven Development##
+##Maintence, Testing and Support##
 
