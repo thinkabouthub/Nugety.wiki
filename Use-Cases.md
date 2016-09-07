@@ -1,4 +1,4 @@
-#Some Use Cases for using Nugety#
+#Some Use Cases for adopting Nugety#
 
 ##Loosely Coupled Design##
 ##Distributed Development Team##
