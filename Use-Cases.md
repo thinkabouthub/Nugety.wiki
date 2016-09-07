@@ -14,5 +14,12 @@ Outsourcing of software development and distributed development teams is now com
 
 Modular design is a tried, tested and proven approach for reducing cross-cutting concerns across a solution. With Nugety you can ensure the design of your application is sensitive to the graceful replacement of its parts as required.
 
+##Planned Architecture can support Agile Development##
+As described by [Martin Fowler](http://martinfowler.com/bliki/EvolutionarySOA.html), **Evolutionary design**, in contrast to **Planned Design** is an essential aspect of **agile methods**. One of the key foundations of agile methods is the desire to handle, indeed welcome, change.
+
+>Planned design works out the design of software and it's functionality in one phase and builds (programs) it in a subsequent phase. In this case changing the design is hard once you've begun construction. Evolutionary design assumes regular change of the design even once you've done significant programming.
+
+Nugety can facilitate **Agile Development** by allowing modules to be created, modified or even replaced with minimal or no impact on the host application.
+
 ##Test Driven Development##
 
