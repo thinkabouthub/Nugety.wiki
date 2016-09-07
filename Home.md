@@ -13,8 +13,10 @@ Modular Archtecture. Modular architecture encourages the logical and physical Se
 
 In comparison to monolithic compositition of components and assemblies which is arguably an anti-pattern, Modular design is now actively encouraged by Microsoft and is a fundamental principal of ASP.NET Core. 
 
-# How about some [Use Cases](https://github.com/thinkabouthub/Nugety/wiki/use-cases/) for Nugety?
+# So what now?
 
-# How do I [Get Started](https://github.com/thinkabouthub/Nugety/wiki/getting-started/) with Nugety?
+## How about some [Use Cases](https://github.com/thinkabouthub/Nugety/wiki/use-cases/) for Nugety?
 
-# Where can I find latest [NuGet packages](https://www.myget.org/feed/Packages/nugety) for Nugety?
+## How do I [Get Started](https://github.com/thinkabouthub/Nugety/wiki/getting-started/) with Nugety?
+
+## Where can I find latest [NuGet packages](https://www.myget.org/feed/Packages/nugety) for Nugety?
