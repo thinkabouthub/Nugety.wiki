@@ -4,3 +4,15 @@ Nugety for Microsoft .NET provides support for the **Modular Composition** of bo
  
 ## Build Status
 ![MyGet publish status](https://www.myget.org/BuildSource/Badge/nugety?identifier=751a41fc-bba0-4db0-951c-2633cb3ae9c0)
+
+# So why use Nugety?
+
+This question is best answered by the likes of **Martin Fowler** in his blog post [Sacrifical Architecture](http://martinfowler.com/bliki/SacrificialArchitecture.html). The most effective way of adhering to the principal of Sacrifical Architecture is through 
+
+Modular Archtecture. Modular architecture encourages the logical and physical Seperation of Concerns allowing functionality to be easily upgraded or replaced.
+
+In comparison to monolithic compositition of components and assemblies which is arguably an anti-pattern, Modular design is now actively encouraged by Microsoft and is a fundamental principal of ASP.NET Core. 
+
+# How about some [Use Cases](https://github.com/thinkabouthub/Nugety/wiki/use-cases/) for Nugety?
+
+# How do I [Get Started](https://github.com/thinkabouthub/Nugety/wiki/getting-started/) with Nugety?
