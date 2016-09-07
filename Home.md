@@ -5,7 +5,7 @@ Nugety for Microsoft .NET provides support for the **Modular Composition** of bo
 ## Build Status
 ![MyGet publish status](https://www.myget.org/BuildSource/Badge/nugety?identifier=751a41fc-bba0-4db0-951c-2633cb3ae9c0)
 
-# So why use Nugety?
+# Why use Nugety?
 
 This question is best answered by the likes of **Martin Fowler** in his blog post [Sacrifical Architecture](http://martinfowler.com/bliki/SacrificialArchitecture.html). The most effective way of adhering to the principal of Sacrifical Architecture is through 
 
