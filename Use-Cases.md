@@ -1,6 +1,5 @@
 #Some Use Cases for adopting Nugety#
 
-##Loosely Coupled Design##
 ##Distributed Development Team##
 By definition, Distributed Development is difficult due to the ‘tyranny of distance’. In fact, in the early days of Agile adoption, some purists believed that Agility and Distributed Development could not coexist
 
@@ -8,6 +7,12 @@ Outsourcing of software development and distributed development teams is now com
   
 ##Loosely Coupled Design##
 **Modular Architecture** and **"Microservices"** - yet another new term on the crowded streets of software architecture, are two solutions to this design challenge, yet are not mutually exclusive. In the "real world", Microservices can often introduce a whole set of new challenges around scaling and manageability. In addition, the suite of services you choose to make available within a single process and how these services are grouped will usually benefit from Nugety and a Modular design. 
-##[Sacrifical Architecture](http://martinfowler.com/bliki/SacrificialArchitecture.html)##
+
+##Sacrifical Architecture##
+[Sacrifical Architecture](http://martinfowler.com/bliki/SacrificialArchitecture.html) as described by Martin Fowler
+>So what does it mean to deliberately choose a sacrificial architecture? Essentially it means accepting now that in a few years time you'll (hopefully) need to throw away what you're currently building. This can mean accepting limits to the cross-functional needs of what you're putting together. It can mean thinking now about things that can make it easier to replace when the time comes - software designers rarely think about how to design their creation to support its graceful replacement. It also means recognizing that software that's thrown away in a relatively short time can still deliver plenty of value.
+
+Modular design is a tried, tested and proven approach for reducing cross-cutting concerns across a solution. With Nugety you can ensure the design of your application is sensitive to the graceful replacement of its parts as required.
+
 ##Test Driven Development##
 
