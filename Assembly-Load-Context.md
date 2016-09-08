@@ -1,1 +1,12 @@
-Assembly-Load-Context
+#.NET Core#
+
+
+
+
+
+
+
+#.NET Framework#
+
+
+##Compromises##
