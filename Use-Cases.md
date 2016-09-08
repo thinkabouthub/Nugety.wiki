@@ -23,5 +23,5 @@ As described by [Martin Fowler](http://martinfowler.com/bliki/EvolutionarySOA.ht
 
 Nugety can facilitate **Agile Development** by assuming the principals of **Sacrificial Architecture**. It allows modules to be created quickly and in isolation from the common code-base. With Nugety, a module can be easily modified or even replaced with minimal or no impact on other modules.
 
-##Maintence, Testing and Support##
-
+##Testing, Maintenance, and Support##
+Modular Architecture can greatly assist with the testing of new features and functionality.
