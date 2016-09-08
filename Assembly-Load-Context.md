@@ -11,6 +11,8 @@ It is these differences that have made a concept such as Nugety possible without
 #.NET Framework#
 While the benefits of Nugety are best realised when targeting netstandard or .NET Core\ASP.NET Core, [Nugety](https://github.com/thinkabouthub/Nugety) can still be used with the .NET Framework. Of course when using Nugety with the .NET Framework, you will be limited by the [restrictions](https://msdn.microsoft.com/en-us/library/dd153782(v=vs.110).aspx) imposed by having an application domain and just three assembly load contexts.
 
+This should not be a reason for not using Nugety, however, the theoretical compromises and limitations should not be ignored. 
+
 ##Compromises##
 ###Strong-Named assemblies###
 In some cases [Strong-Named assemblies](https://msdn.microsoft.com/en-us/library/wd40t7ad(v=vs.110).aspx) will be necessary. However, using Strong-Named assemblies will also eliminate many of the issues which arise from using multiple versions of the same assembly.
