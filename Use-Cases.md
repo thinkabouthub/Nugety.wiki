@@ -8,7 +8,7 @@ Outsourcing of software development and distributed development teams is now com
 ##Loosely Coupled Design##
 **Modular Architecture** and **"Microservices"** - yet another new term on the crowded streets of software architecture, are two solutions to this design challenge, yet are not mutually exclusive. In the "real world", Microservices can often introduce a whole set of new challenges around scaling and manageability. In addition, the suite of services you choose to make available within a single process and how these services are grouped will usually benefit from Nugety and a Modular design. 
 
-[NugetyCore](https://github.com/thinkabouthub/NugetyCore) will load each [Module Initializer](https://github.com/thinkabouthub/Nugety/wiki/Module-Initializer) assembly and any dependencies via a module specific **Assembly Load Context**. This will help in the Separation of Concerns and in minimising the leakage between modules.
+[NugetyCore](https://github.com/thinkabouthub/NugetyCore) will load each [Module Initializer](https://github.com/thinkabouthub/Nugety/wiki/Module-Initializer) assembly and any dependencies via a module specific **Assembly Load Context**. This will help in the Separation of Concerns and in minimising any leakage between modules.
 
 ##Sacrificial Architecture##
 [Sacrificial Architecture](http://martinfowler.com/bliki/SacrificialArchitecture.html) as described by Martin Fowler
