@@ -9,7 +9,7 @@ With the application domain gone and greater control over how and when a load co
 It is these differences that have made a concept such as Nugety possible without having to compromise on the fundamental vision or design for a module loader.
 
 #.NET Framework#
-While the benefits of Nugety are best realised when targeting netstandard or .NET Core\ASP.NET Core, [Nugety](https://github.com/thinkabouthub/Nugety) can still be used with the .NET Framework. Of course when using Nugety with the .NET Framework, you will be limited by the [restrictions](https://msdn.microsoft.com/en-us/library/dd153782(v=vs.110).aspx) imposed by having an application domain and just three assembly load contexts. In many cases, this is purely a theoretical compromise or limitation and Nugety can still offer great value. 
+While the benefits of Nugety are best realised when targeting netstandard or .NET Core\ASP.NET Core, [Nugety](https://github.com/thinkabouthub/Nugety) can still be used with the .NET Framework. Of course when using Nugety with the .NET Framework, you will be limited by the [restrictions](https://msdn.microsoft.com/en-us/library/dd153782(v=vs.110).aspx) imposed by having an application domain and just three assembly load contexts. In many cases, this is purely a theoretical compromise\limitation and Nugety will still offer great value. 
 
 ##Compromises##
 ###Strong-Named assemblies###
