@@ -1,1 +1,0 @@
-Nugety-Catalog-for-Directory
