@@ -8,3 +8,12 @@ Note the way in which module dependencies are handled varies between [Nugety](ht
 ## Build Status
 ![MyGet publish status](https://www.myget.org/BuildSource/Badge/nugety?identifier=751a41fc-bba0-4db0-951c-2633cb3ae9c0)
 
+# So what now?
+
+## How about some [Use Cases](https://github.com/thinkabouthub/NugetyCore/wiki/use-cases/) for Nugety?
+
+## How do I [Get Started](https://github.com/thinkabouthub/NugetyCore/wiki/getting-started/) with Nugety?
+
+## Where can I find latest [NuGet packages](https://www.nuget.org/packages?q=nugety) for Nugety?
+
+
