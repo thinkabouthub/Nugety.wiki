@@ -9,11 +9,11 @@ While in most cases the process of locating an assembly through codebases or pro
 
 
 ## Sample Code
-By default, Nugety will probe the Catalog for dependencies that .NET has failed to resolve. However, this behaviour can be explicitly set or overridden using the ProbeCatalogForDependencies property.
+By default, Nugety will probe the Catalog for dependencies that .NET has failed to resolve. However, this behaviour can be explicitly set or overridden using the ProbeCatalogForDependency property.
 
 ```C#
 var modules = new NugetyCatalog()
-	.Options.SetProbeCatalogForDependencies(true)
+	.Options.SetProbeCatalogForDependency(true)
 	.FromDirectory()
 	.GetModules<IModuleInitializer>().Load();
 ```
