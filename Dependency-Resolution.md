@@ -10,7 +10,7 @@ A "real world" edge case could arise through the use of System.Configuration.Con
 
 .NET will try and locate and bind to the target assembly. However, as the calling assembly's codebase does not match the  location of the target assembly and .NET does not probe the Nugety Catalog, it will fail to resolve. In this case, Nugety will then probe the Catalog in search of the assembly. 
 
-As there is no correlation between the calling assembly and a Module, Nugety will search all modules for a match based on [AssemblyName](https://msdn.microsoft.com/en-us/library/system.reflection.assemblyname(v=vs.110).aspx). In this scenario, if the target assembly with the same unique identity is bundled with more than one module, Nugety will return the first instance found found.
+As there is no correlation between the calling assembly and a Module, Nugety will search all modules for a match based on [AssemblyName](https://msdn.microsoft.com/en-us/library/system.reflection.assemblyname(v=vs.110).aspx). In this scenario, if the target assembly with the same unique identity is bundled with more than one module, Nugety will return the first one found.
 
 ## Sample Code
 By default, Nugety will probe the Catalog for dependencies that .NET has failed to resolve. However, this behaviour can be explicitly set or overridden using the **ProbeCatalogForDependency** property.
