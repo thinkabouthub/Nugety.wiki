@@ -6,7 +6,11 @@ To [locate and bind](https://msdn.microsoft.com/en-us/library/aa720133.aspx) to 
 While in most cases the process of locating an assembly through codebases or probing is successful, there are edge cases to be considered. The additional probing capabilities of Nugety are helpful in handling these edge cases. If .NET fails to resolve the location of an assembly, Nugety can probe the Catalog for a match.
 
 ## Sample Edge case
+A "real world" edge case could arise through the use of System.Configuration.ConfigurationManager and GetSection. A Configuration Section allows a complex type and its contents to be defined, which is then deserialized by the ConfigurationManager. In this scenario the complex type is defined within an assembly located with a module.
 
+.NET will try and locate and bind to the target assembly. However, as the calling assembly's codebase does not match the  location of the target assembly and .NET does not probe the Nugety Catalog, it will fail to resolve. In this case, Nugety will then probe the Catalog in search of the assembly. 
+
+As there is no correlation between the calling assembly and a Module, Nugety will search all modules for a match based on [AssemblyName](https://msdn.microsoft.com/en-us/library/system.reflection.assemblyname(v=vs.110).aspx). In this scenario, if the target assembly with the same unique identity is bundled with more than one module, Nugety will return the first instance found found.
 
 ## Sample Code
 By default, Nugety will probe the Catalog for dependencies that .NET has failed to resolve. However, this behaviour can be explicitly set or overridden using the **ProbeCatalogForDependency** property.
