@@ -1,4 +1,4 @@
-# Nugety for .NET Framework
+# <img src="https://github.com/thinkabouthub/Nugety/blob/master/nugety_icon.png" width="48">ugety for .NET Framework 
 
 ## Please refer to our full [documentation here](https://github.com/thinkabouthub/NugetyCore/wiki) for details.
 
