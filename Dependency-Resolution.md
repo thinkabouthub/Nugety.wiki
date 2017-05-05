@@ -1,6 +1,6 @@
 During [Module Discovery](https://github.com/thinkabouthub/NugetyCore/wiki/Module-Discovery) Nugety will probe the target Catalog for module assemblies. By calling [Load Module](https://github.com/thinkabouthub/NugetyCore/wiki/Load-Module), Nugety will then load these assemblies into the [Default Load Context](https://msdn.microsoft.com/en-us/library/dd153782(v=vs.110).aspx).
 
-To [locate and bind](https://msdn.microsoft.com/en-us/library/aa720133.aspx) to a dependency, .NET adheres to a set of clearly defined steps. This involves [locating an assembly through codebases or probing](https://msdn.microsoft.com/en-us/library/aa720659.aspx). As the calling assembly's location is a hint about where to find dependent assemblies, dependencies that exist in the same location will automatically be discovered.
+To [locate and bind](https://msdn.microsoft.com/en-us/library/aa720133.aspx) to a dependency, .NET adheres to a set of clearly defined steps. This involves [locating an assembly through codebases or probing](https://msdn.microsoft.com/en-us/library/aa720659.aspx). As the calling assembly's location is a hint for finding dependent assemblies, dependencies that exist in the same location will automatically be discovered.
 
 ## Sample Code
 By default, Nugety will probe the Catalog for dependencies that .NET has failed to resolve. However, this behaviour can be explicitly set or overridden using the **ProbeCatalogForDependency** property.
