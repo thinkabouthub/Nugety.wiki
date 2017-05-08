@@ -25,8 +25,8 @@ In the case where where .NET fails to find an assembly through codebases or prob
 
 3. AssemblyName
 
-   Search the Nugety Catalog for an Assembly based on [AssemblyName](https://msdn.microsoft.com/en-us/library/system.reflection.assemblyname(v=vs.110).aspx). 
-   The option is not as efficient as a FileName search. As Nugety loops through each file in the catalog, it must initialise an AssemblyName for comparison.
+   Search the Nugety Catalog for a dependency based on [AssemblyName](https://msdn.microsoft.com/en-us/library/system.reflection.assemblyname(v=vs.110).aspx). 
+   This option is not as efficient as a FileName search. As Nugety loops through each assembly located in the catalog, it must initialise an AssemblyName to compare with the target dependency.
 
 4. OptimisticRedirect
 
