@@ -38,7 +38,7 @@ By default, Nugety will probe the Catalog for dependencies that .NET has failed 
 
 ```C#
 var modules = new NugetyCatalog()
-	.Options.SetProbeCatalogForDependency(true)
+	.Options.SetAssemblySearchMode(AssemblySearchModes.SearchCatalog | AssemblySearchModes.AssemblyName | AssemblySearchModes.FileName)
 	.FromDirectory()
 	.GetModules<IModuleInitializer>().Load();
 ```
