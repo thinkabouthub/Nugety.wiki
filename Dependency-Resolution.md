@@ -17,6 +17,7 @@ In the case where where .NET fails to find an assembly through codebases or prob
 
    Enable or disable probing of the Nugety Catalog. If SearchCatalog is not selected, 
    then all other AssemblySearchModes will be ignored. 
+
 2. FileName 
 
    Search the Nugety Catalog for an Assembly based on FileName. 
@@ -25,8 +26,7 @@ In the case where where .NET fails to find an assembly through codebases or prob
 3. AssemblyName
 
    Search the Nugety Catalog for an Assembly based on [AssemblyName](https://msdn.microsoft.com/en-us/library/system.reflection.assemblyname(v=vs.110).aspx). 
-   The option is not as efficient as a FileName search as it is necessary to initialise an AssemblyName for each assembly 
-   within the Catalog.
+   The option is not as efficient as a FileName search. As Nugety loops through each file in the catalog, it must initialise an AssemblyName for comparison.
 
 4. OptimisticRedirect
 
