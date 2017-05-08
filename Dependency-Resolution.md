@@ -14,14 +14,24 @@ A "real world" edge case could arise through the use of System.Configuration.Con
 In the case where where .NET fails to find an assembly through codebases or probing, Nugety offers an alternative option for discovering a dependency. Nugety can increase the scope of the probing process to include the Module Catalog. The AssemblySearchModes allow this process to be optimised by selecting one or more of the following enum values
 
 1. SearchCatalog
+
    Enable or disable probing of the Nugety Catalog. If SearchCatalog is not selected, 
    then all other AssemblySearchModes will be ignored. 
-2. AssemblyName
-   
-3. FileName
+2. FileName 
+
+   Search the Nugety Catalog for an Assembly based on FileName. 
+   While this option is faster than an AssemblyName search, it's dependent on Assembly and FileName being the same.
+
+3. AssemblyName
+
+   Search the Nugety Catalog for an Assembly based on [AssemblyName](https://msdn.microsoft.com/en-us/library/system.reflection.assemblyname(v=vs.110).aspx). 
+   The option is not as efficient as a FileName search as it is necessary to initialise an AssemblyName for each assembly 
+   within the Catalog.
+
 4. OptimisticRedirect
 
-As there is no correlation between the calling assembly and a Module, Nugety will search all modules for a match based on [AssemblyName](https://msdn.microsoft.com/en-us/library/system.reflection.assemblyname(v=vs.110).aspx). In this scenario, if the target assembly with the same unique identity is bundled with more than one module, Nugety will return the first one found.
+
+As there is no correlation between the calling assembly and a Module, Nugety will search all modules for a match based on AssemblyName. In this scenario, if the target assembly with the same unique identity is bundled with more than one module, Nugety will return the first one found.
 
 ## Sample Code
 By default, Nugety will probe the Catalog for dependencies that .NET has failed to resolve. However, this behaviour can be explicitly set or overridden using the **ProbeCatalogForDependency** property.
